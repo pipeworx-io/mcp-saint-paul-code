@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-saint-paul-code",
+  "version": "0.1.0",
+  "description": "Saint Paul (Minnesota) Legislative Code MCP. Keyless, live per request.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-saint-paul-code": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "saint-paul-code"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-saint-paul-code.git"
+  },
+  "mcpName": "io.github.pipeworx-io/saint-paul-code",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "saint-paul-code",
+    "gatewaySlug": "saint-paul-code",
+    "sourceHash": "v1-12dacfdd069ba1d8e7da5de520374bc695400138ec6fc7bfb655f37a51d7633e",
+    "sourceCommit": "5c5acf8f8fb29df2757b99163e55250248f9641c"
+  }
+}
